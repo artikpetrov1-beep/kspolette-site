@@ -36,7 +36,7 @@ img{max-width:100%;height:auto;display:block}
 .btn-small:hover{background:var(--br);color:#fff}
 .hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-block:24px 88px}
 .hero-text{flex:1 1 360px;display:flex;flex-direction:column;gap:24px}
-.hero-img{flex:0 1 440px;margin:0 auto}
+.hero-img{flex:1 1 520px;margin:0}
 .hero-img img{width:100%;border-radius:4px;box-shadow:0 24px 48px -24px rgba(59,36,24,.35)}
 .band{background:rgba(255,255,255,.45);padding-block:88px}
 .stack{display:flex;flex-direction:column;gap:40px}
